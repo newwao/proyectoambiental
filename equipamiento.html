@@ -1,0 +1,583 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Componente I: Equipamiento e Implementación | Proyecto Ambiental San Antonio</title>
+    <meta name="description" content="Página oficial del Componente I: Equipamiento e Implementación de Monitoreo Ambiental. Sensores IOT de aire, estaciones hídricas automatizadas y telemetría en tiempo real en San Antonio.">
+    <meta name="keywords" content="Equipamiento Ambiental, Monitoreo IOT, Sensores de Aire, PM2.5, Calidad del Agua, San Antonio, Telemetría, MDSA">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Material 3 Eco Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- 1. ENCABEZADO Y NAVEGACIÓN -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">Proyecto de Gestión Ambiental</span>
+                    <span class="brand-sub">Municipalidad Distrital de San Antonio - Mariscal Nieto</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="equipamiento.html" class="nav-link active">Equipamiento</a></li>
+                    <li><a href="capacitacion.html" class="nav-link">Capacitación</a></li>
+                    <li><a href="herramientas.html" class="nav-link">Herramientas</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="denuncia.html" class="btn btn-primary report-complaint-btn" title="Denuncia Ambiental">
+                    <i class="fa-solid fa-bullhorn"></i> <span class="btn-text">Denuncia Ambiental</span>
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menú de navegación">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. CABECERA HERO DE EQUIPAMIENTO -->
+    <section class="section bg-forest text-white" style="padding: 70px 0 80px 0; background: linear-gradient(135deg, #0B3326 0%, #0F4C3A 60%, #14634C 100%);">
+        <div class="container text-center">
+            <span class="hero-tag" style="background: rgba(16, 185, 129, 0.2); color: var(--teal-400); border: 1px solid rgba(20, 184, 166, 0.3);">
+                <i class="fa-solid fa-microchip"></i> Componente I: Tecnología & Monitoreo
+            </span>
+            <h1 class="hero-title" style="font-size: 2.8rem; margin-top: 16px;">Equipamiento e Implementación Ambiental</h1>
+            <p class="hero-description" style="max-width: 780px; margin: 0 auto; color: #CBD5E1;">
+                Despliegue de vanguardia tecnológica en los 5 sectores de San Antonio: Red de sensores IOT de calidad de aire, estaciones subacuáticas en el Río San Antonio y telemetría 24/7 en acceso abierto.
+            </p>
+        </div>
+    </section>
+
+    <!-- 3. DETALLE DE LOS 4 PILARES TECNOLÓGICOS DEL EQUIPAMIENTO -->
+    <section class="section" style="padding: 70px 0 40px 0;">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle"><i class="fa-solid fa-sliders"></i> Infraestructura Instalada</span>
+                <h2 class="section-title">Equipamiento Tecnológico Desplegado</h2>
+                <p class="section-lead">Conozca las especificaciones técnicas de los dispositivos que registran y protegen el ecosistema de San Antonio.</p>
+            </div>
+
+            <div class="components-grid">
+                
+                <!-- Dispositivo 1 -->
+                <div class="component-card md3-card">
+                    <div class="comp-img-wrapper">
+                        <img src="assets/images/hero.jpg" alt="Sensores IOT de Aire">
+                        <div class="comp-icon-badge bg-forest">
+                            <i class="fa-solid fa-tower-cell"></i>
+                        </div>
+                    </div>
+                    <div class="comp-body">
+                        <span class="comp-number">Tecnología 01</span>
+                        <h3>Estaciones IOT de Calidad del Aire</h3>
+                        <p>
+                            Sensores láser de dispersión óptica para medición continua de material particulado fino (PM2.5, PM10) y gases contaminantes (NO₂, CO₂).
+                        </p>
+                        <ul class="comp-features">
+                            <li><i class="fa-solid fa-circle-check icon-green"></i> Alimentación con Paneles Solares Monocristalinos</li>
+                            <li><i class="fa-solid fa-circle-check icon-green"></i> Conectividad Inalámbrica LoRaWAN & 5G</li>
+                            <li><i class="fa-solid fa-circle-check icon-green"></i> Margen de Error Preciso &lt; 2.5%</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Dispositivo 2 -->
+                <div class="component-card md3-card">
+                    <div class="comp-img-wrapper">
+                        <img src="assets/images/urban_garden.jpg" alt="Estaciones Hídricas Fluviales">
+                        <div class="comp-icon-badge bg-teal">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                    </div>
+                    <div class="comp-body">
+                        <span class="comp-number">Tecnología 02</span>
+                        <h3>Sondas Hídricas para Canales de Riego</h3>
+                        <p>
+                            Estaciones sumergibles multiparamétricas para monitoreo de canales de riego, pozos de agua y canalizaciones agrícolas del distrito.
+                        </p>
+                        <ul class="comp-features">
+                            <li><i class="fa-solid fa-circle-check icon-teal"></i> Medición de pH, Oxígeno Disuelto y Turbidez</li>
+                            <li><i class="fa-solid fa-circle-check icon-teal"></i> Alerta Temprana por Crecidas de Caudal</li>
+                            <li><i class="fa-solid fa-circle-check icon-teal"></i> Detección de Vertimientos Ilegales</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Dispositivo 3 -->
+                <div class="component-card md3-card">
+                    <div class="comp-img-wrapper">
+                        <img src="assets/images/management_tools.jpg" alt="Sonómetros de Confort Acústico">
+                        <div class="comp-icon-badge bg-cyan">
+                            <i class="fa-solid fa-volume-low"></i>
+                        </div>
+                    </div>
+                    <div class="comp-body">
+                        <span class="comp-number">Tecnología 03</span>
+                        <h3>Sonómetros de Presión Acústica</h3>
+                        <p>
+                            Red de micrófonos de campo libre clase 1 para supervisar el mapa de confort sonoro en avenidas y zonas residenciales.
+                        </p>
+                        <ul class="comp-features">
+                            <li><i class="fa-solid fa-circle-check icon-cyan"></i> Registro de Decibelios en Tiempo Real (dB)</li>
+                            <li><i class="fa-solid fa-circle-check icon-cyan"></i> Mapeo Diferenciado Diurno y Nocturno</li>
+                            <li><i class="fa-solid fa-circle-check icon-cyan"></i> Filtro Activo contra Ruidos de Viento</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Dispositivo 4 -->
+                <div class="component-card md3-card">
+                    <div class="comp-img-wrapper">
+                        <img src="assets/images/recycling.jpg" alt="Centro de Procesamiento y Datos GIS">
+                        <div class="comp-icon-badge bg-amber">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                    </div>
+                    <div class="comp-body">
+                        <span class="comp-number">Tecnología 04</span>
+                        <h3>Servidor Abierto & Plataforma GIS</h3>
+                        <p>
+                            Infraestructura de datos espaciales y servidor de datos abiertos que procesa la telemetría distrital en tiempo real.
+                        </p>
+                        <ul class="comp-features">
+                            <li><i class="fa-solid fa-circle-check icon-amber"></i> Servidor Nube con 99.9% de Disponibilidad</li>
+                            <li><i class="fa-solid fa-circle-check icon-amber"></i> Integración con el Catastro Municipal MDSA</li>
+                            <li><i class="fa-solid fa-circle-check icon-amber"></i> Acceso Público y Descarga Abierta</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PANEL DE MONITOREO AMBIENTAL POR MUESTREO INTEGRADO -->
+    <section class="section section-dashboard bg-alt" id="dashboard-vivo">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="live-status-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-flask-vial"></i> Reportes del Componente I</span>
+                    <span class="badge-live-pulse" id="live-indicator-tag" style="background: #0F4C3A; color: white;"><i class="fa-solid fa-flask-vial"></i> REPORTE DE MUESTREOS - MES DE JULIO</span>
+                </div>
+                <h2 class="section-title">Panel de Muestreos Ambientales - Mes de Julio</h2>
+                <p class="section-lead">
+                    Monitoree los resultados consolidados de los muestreos periódicos y análisis de laboratorio del mes de Julio en los 5 sectores ambientales de San Antonio.
+                </p>
+                <div class="live-timestamp-box" style="background: #E6F4EA; border-color: #0F4C3A;">
+                    <i class="fa-solid fa-calendar-check" style="color: #0F4C3A;"></i> Período del Reporte Oficial: <strong id="live-timestamp">01 de Julio al 31 de Julio de 2026 (Consolidado Mensual)</strong>
+                </div>
+            </div>
+
+            <!-- Botones de Selección de Período de Muestreo de Julio -->
+            <div class="sampling-period-selector" style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 24px;">
+                <button class="btn btn-sm btn-primary sampling-btn active" data-period="julio-full" style="background: #0F4C3A; border: none; font-weight: 700;">
+                    <i class="fa-solid fa-calendar-days"></i> Consolidado Julio
+                </button>
+                <button class="btn btn-sm btn-outline sampling-btn" data-period="sem-1" style="background: #FFFFFF; font-weight: 600;">
+                    <i class="fa-solid fa-calendar-check"></i> Sem 1 (01 - 07 Jul)
+                </button>
+                <button class="btn btn-sm btn-outline sampling-btn" data-period="sem-2" style="background: #FFFFFF; font-weight: 600;">
+                    <i class="fa-solid fa-calendar-check"></i> Sem 2 (08 - 14 Jul)
+                </button>
+                <button class="btn btn-sm btn-outline sampling-btn" data-period="sem-3" style="background: #FFFFFF; font-weight: 600;">
+                    <i class="fa-solid fa-calendar-check"></i> Sem 3 (15 - 21 Jul)
+                </button>
+                <button class="btn btn-sm btn-outline sampling-btn" data-period="sem-4" style="background: #FFFFFF; font-weight: 600;">
+                    <i class="fa-solid fa-calendar-check"></i> Sem 4 (22 - 31 Jul)
+                </button>
+            </div>
+
+            <!-- Botones de Pestaña para Categorías de Métricas -->
+            <div class="dashboard-tabs">
+                <button class="tab-btn active" data-tab="tab-aire"><i class="fa-solid fa-wind"></i> Calidad del Aire (ICA)</button>
+                <button class="tab-btn" data-tab="tab-ruido"><i class="fa-solid fa-volume-low"></i> Nivel Acústico (dB)</button>
+                <button class="tab-btn" data-tab="tab-rio"><i class="fa-solid fa-water"></i> Calidad del Agua (Canales)</button>
+                <button class="tab-btn" data-tab="tab-mapa"><i class="fa-solid fa-map"></i> Mapa de Sensores</button>
+            </div>
+
+            <div class="tab-contents">
+                
+                <!-- Pestaña: Calidad del Aire -->
+                <div class="tab-pane active" id="tab-aire">
+                    <div class="dashboard-grid">
+                        <div class="dash-card md3-card">
+                            <div class="dash-card-header">
+                                <div>
+                                    <h3>Índice de Calidad del Aire (ICA) - Muestreo de Julio</h3>
+                                    <p class="text-muted">Promedio de las Estaciones de San Antonio</p>
+                                </div>
+                                <span class="badge badge-success" id="badge-aqi-status"><i class="fa-solid fa-circle-check"></i> Excelente (ECA OK)</span>
+                            </div>
+
+                            <div class="gauge-wrapper">
+                                <div class="gauge-circle" id="gauge-circle-aqi" style="--percent: 32;">
+                                    <div class="gauge-inner">
+                                        <span class="gauge-val" id="live-aqi-val">32</span>
+                                        <span class="gauge-unit">AQI</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="metric-breakdown">
+                                <div class="breakdown-item">
+                                    <span>Material Particulado PM2.5:</span>
+                                    <strong><span id="live-pm25">7.4</span> µg/m³ <small class="text-success">(Límite &lt; 15)</small></strong>
+                                </div>
+                                <div class="breakdown-item">
+                                    <span>Material Particulado PM10:</span>
+                                    <strong><span id="live-pm10">14.2</span> µg/m³ <small class="text-success">(Límite &lt; 40)</small></strong>
+                                </div>
+                                <div class="breakdown-item">
+                                    <span>Dióxido de Nitrógeno (NO2):</span>
+                                    <strong><span id="live-no2">11</span> ppb <small class="text-success">(Óptimo)</small></strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dash-card md3-card">
+                            <div class="dash-card-header">
+                                <h3>Estaciones de Monitoreo Activas</h3>
+                                <p class="text-muted">Telemetría de Sensores en Tiempo Real</p>
+                            </div>
+                            <div class="station-list">
+                                <div class="station-item">
+                                    <div class="station-info">
+                                        <i class="fa-solid fa-tower-broadcast icon-green"></i>
+                                        <div>
+                                            <strong>Estación Central - Plaza San Antonio</strong>
+                                            <small>Sector 1: Centro Histórico</small>
+                                        </div>
+                                    </div>
+                                    <span class="badge badge-success" id="st-1-val">28 AQI (Puro)</span>
+                                </div>
+                                <div class="station-item">
+                                    <div class="station-info">
+                                        <i class="fa-solid fa-tower-broadcast icon-teal"></i>
+                                        <div>
+                                            <strong>Estación Agrícola - Canales de Riego</strong>
+                                            <small>Sector 2: Zonas Agrícolas y Viveros</small>
+                                        </div>
+                                    </div>
+                                    <span class="badge badge-success" id="st-2-val">24 AQI (Puro)</span>
+                                </div>
+                                <div class="station-item">
+                                    <div class="station-info">
+                                        <i class="fa-solid fa-tower-broadcast icon-cyan"></i>
+                                        <div>
+                                            <strong>Estación Reserva - Los Cedros</strong>
+                                            <small>Sector 3: Reserva Ecológica</small>
+                                        </div>
+                                    </div>
+                                    <span class="badge badge-success" id="st-3-val">18 AQI (Puro)</span>
+                                </div>
+                            </div>
+
+                            <!-- Historial de Registro en Vivo -->
+                            <div class="live-ticker-log">
+                                <h4><i class="fa-solid fa-list-check"></i> Registro de Telemetría IOT en Vivo</h4>
+                                <div class="ticker-box" id="ticker-box">
+                                    <p class="ticker-item"><span class="ticker-time">11:42:30</span> Sensor #01 (Plaza Principal): Paquete IOT recibido (28.2 AQI)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pestaña: Nivel Acústico -->
+                <div class="tab-pane" id="tab-ruido">
+                    <div class="dashboard-grid">
+                        <div class="dash-card md3-card">
+                            <div class="dash-card-header">
+                                <h3>Nivel de Ruido Ambiental (Nivel Acústico en Vivo)</h3>
+                                <p class="text-muted">Promedio Zonas Residenciales</p>
+                            </div>
+                            <div class="sound-gauge-container">
+                                <div class="sound-level">
+                                    <span class="sound-num" id="live-sound-val">44.5</span>
+                                    <span class="sound-unit">dB</span>
+                                </div>
+                                <div class="sound-status">
+                                    <span class="badge badge-success">Confortable (ECA Ruido OK)</span>
+                                    <p class="text-muted">Zona Residencial San Antonio</p>
+                                </div>
+
+                                <!-- Animación de Onda Sonora -->
+                                <div class="sound-bars-wrapper">
+                                    <span class="s-bar bar-1"></span>
+                                    <span class="s-bar bar-2"></span>
+                                    <span class="s-bar bar-3"></span>
+                                    <span class="s-bar bar-4"></span>
+                                    <span class="s-bar bar-5"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dash-card md3-card">
+                            <div class="dash-card-header">
+                                <h3>Variación Sonora en Tiempo Real</h3>
+                                <p class="text-muted">Sensores de Presión Sonora Continuos</p>
+                            </div>
+                            <ul class="schedule-noise-list">
+                                <li><span>Diurno (07:00 - 19:00):</span> <strong id="live-noise-day">48.2 dB <span class="badge badge-success">Normal</span></strong></li>
+                                <li><span>Vespertino (19:00 - 23:00):</span> <strong id="live-noise-eve">42.0 dB <span class="badge badge-success">Silencioso</span></strong></li>
+                                <li><span>Nocturno (23:00 - 07:00):</span> <strong id="live-noise-night">35.4 dB <span class="badge badge-success">Muy Silencioso</span></strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pestaña: Calidad del Agua en Canales de Riego -->
+                <div class="tab-pane" id="tab-rio">
+                    <div class="dashboard-grid">
+                        <div class="dash-card md3-card">
+                            <div class="dash-card-header">
+                                <h3>Calidad del Agua - Canales de Riego (Muestreo de Julio)</h3>
+                                <p class="text-muted">Análisis en Canales Agrícolas y Acuíferos Distritales</p>
+                            </div>
+                            <div class="water-metrics-grid">
+                                <div class="water-box">
+                                    <i class="fa-solid fa-vial-circle-check icon-teal"></i>
+                                    <span class="water-val" id="live-water-ph">7.40</span>
+                                    <span class="water-label">pH Neutro (Excelente)</span>
+                                </div>
+                                <div class="water-box">
+                                    <i class="fa-solid fa-lungs-virus icon-green"></i>
+                                    <span class="water-val" id="live-water-do">8.90 mg/L</span>
+                                    <span class="water-label">Oxígeno Disuelto (Óptimo)</span>
+                                </div>
+                                <div class="water-box">
+                                    <i class="fa-solid fa-droplet-slash icon-cyan"></i>
+                                    <span class="water-val" id="live-water-turb">1.20 NTU</span>
+                                    <span class="water-label">Turbidez Muy Baja</span>
+                                </div>
+                                <div class="water-box">
+                                    <i class="fa-solid fa-temperature-three-quarters icon-amber"></i>
+                                    <span class="water-val" id="live-water-temp">16.5 °C</span>
+                                    <span class="water-label">Temperatura del Agua</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dash-card md3-card">
+                            <div class="dash-card-header">
+                                <h3>Biofiltros & Red Ribereña</h3>
+                                <p class="text-muted">Eficiencia del Sistema de Recuperación Fluvial</p>
+                            </div>
+                            <div class="progress-list">
+                                <div class="progress-item">
+                                    <div class="progress-labels">
+                                        <span>Retención de Plásticos en Diques</span>
+                                        <strong>94%</strong>
+                                    </div>
+                                    <div class="progress-bar"><div class="progress-fill" style="width: 94%;"></div></div>
+                                </div>
+                                <div class="progress-item">
+                                    <div class="progress-labels">
+                                        <span>Tratamiento de Aguas Grises</span>
+                                        <strong>88%</strong>
+                                    </div>
+                                    <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pestaña: Mapa de Sensores -->
+                <div class="tab-pane" id="tab-mapa">
+                    <div class="dash-card md3-card text-center" style="padding: 36px;">
+                        <i class="fa-solid fa-map-location-dot" style="font-size: 3rem; color: var(--forest-800); margin-bottom: 16px;"></i>
+                        <h3>Mapa Interactivo de Sensores Distritales San Antonio</h3>
+                        <p class="text-muted" style="max-width: 600px; margin: 0 auto 24px auto;">
+                            Vea la ubicación de las 12 estaciones de monitoreo desplegadas en los 5 sectores ambientales de San Antonio transmitiendo en tiempo real.
+                        </p>
+                        <div class="map-placeholder-box" style="background: var(--warm-bg-alt); padding: 40px; border-radius: var(--radius-md); border: 2px dashed var(--teal-500);">
+                            <p style="font-size: 1.1rem; font-weight: 700; color: var(--forest-900);">
+                                <i class="fa-solid fa-circle-dot icon-green animate-pulse"></i> 12/12 Sensores Transmitiendo Telemetría en Vivo
+                            </p>
+                            <div style="display: flex; justify-content: center; gap: 16px; margin-top: 16px; flex-wrap: wrap;">
+                                <span class="badge badge-success"><i class="fa-solid fa-wifi"></i> Red LoRaWAN & 5G Activa</span>
+                                <span class="badge badge-success"><i class="fa-solid fa-battery-full"></i> Baterías Solares 100% Carga</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. TABLA TÉCNICA DE ESTACIONES Y CALIBRACIÓN -->
+    <section class="section" style="padding: 60px 0 80px 0;">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle"><i class="fa-solid fa-table-list"></i> Control Técnico</span>
+                <h2 class="section-title">Registro de Estaciones de Monitoreo</h2>
+                <p class="section-lead">Relación de equipos IOT instalados, ubicación por sectores y estado de calibración.</p>
+            </div>
+
+            <div class="md3-card" style="padding: 24px; overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.92rem;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--border-color); color: var(--forest-900); font-family: var(--font-heading);">
+                            <th style="padding: 12px 16px;">Código Estación</th>
+                            <th style="padding: 12px 16px;">Ubicación / Sector</th>
+                            <th style="padding: 12px 16px;">Tipo de Medición</th>
+                            <th style="padding: 12px 16px;">Tecnología Sensor</th>
+                            <th style="padding: 12px 16px;">Estado IOT</th>
+                            <th style="padding: 12px 16px;">Última Calibración</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--border-color);">
+                            <td style="padding: 14px 16px; font-weight: 700; color: var(--forest-800);">EST-IOT-01</td>
+                            <td style="padding: 14px 16px;">Plaza Central San Antonio (Sector 1)</td>
+                            <td style="padding: 14px 16px;">Calidad de Aire & Confort Sonoro</td>
+                            <td style="padding: 14px 16px;">Dispersión Óptica Laser PM2.5/PM10</td>
+                            <td style="padding: 14px 16px;"><span class="badge badge-success"><i class="fa-solid fa-circle-check"></i> Transmitiendo</span></td>
+                            <td style="padding: 14px 16px; color: var(--text-muted);">25 de Julio, 2026</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-color);">
+                            <td style="padding: 14px 16px; font-weight: 700; color: var(--forest-800);">EST-HID-02</td>
+                            <td style="padding: 14px 16px;">Malecón Fluvial Río San Antonio (Sector 2)</td>
+                            <td style="padding: 14px 16px;">Calidad de Agua & Turbidez</td>
+                            <td style="padding: 14px 16px;">Sonda Multiparamétrica Subacuática</td>
+                            <td style="padding: 14px 16px;"><span class="badge badge-success"><i class="fa-solid fa-circle-check"></i> Transmitiendo</span></td>
+                            <td style="padding: 14px 16px; color: var(--text-muted);">28 de Julio, 2026</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border-color);">
+                            <td style="padding: 14px 16px; font-weight: 700; color: var(--forest-800);">EST-ECO-03</td>
+                            <td style="padding: 14px 16px;">Reserva Ecológica Los Cedros (Sector 3)</td>
+                            <td style="padding: 14px 16px;">Aire Puro & Radiación UV</td>
+                            <td style="padding: 14px 16px;">Sensor Fotovoltaico Autónomo</td>
+                            <td style="padding: 14px 16px;"><span class="badge badge-success"><i class="fa-solid fa-circle-check"></i> Transmitiendo</span></td>
+                            <td style="padding: 14px 16px; color: var(--text-muted);">30 de Julio, 2026</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 14px 16px; font-weight: 700; color: var(--forest-800);">EST-AGR-04</td>
+                            <td style="padding: 14px 16px;">Zona Agrícola y Huertos (Sector 4)</td>
+                            <td style="padding: 14px 16px;">Humedad de Suelo & Gases (NO₂)</td>
+                            <td style="padding: 14px 16px;">Sensor Agrícola LoRaWAN IP68</td>
+                            <td style="padding: 14px 16px;"><span class="badge badge-success"><i class="fa-solid fa-circle-check"></i> Transmitiendo</span></td>
+                            <td style="padding: 14px 16px; color: var(--text-muted);">01 de Agosto, 2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PIE DE PÁGINA -->
+    <footer class="footer-section">
+        <div class="main-footer">
+            <div class="container footer-container">
+                
+                <!-- Col 1: Datos de la Marca -->
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <div class="logo-text">
+                            <span class="brand-name text-white">Proyecto de Gestión Ambiental</span>
+                            <span class="brand-sub light">Distrito San Antonio</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">
+                        Modernizando el monitoreo ambiental, la educación y los planes de acción para nuestra comunidad.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://web.facebook.com/p/Municipalidad-Distrital-de-San-Antonio-100089064622837/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/sanantonio.moquegua" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@muni.san.antonio" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.gob.pe/munisanantonio-mariscalnieto" target="_blank" rel="noopener noreferrer" aria-label="Gob.pe"><i class="fa-solid fa-globe"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Enlaces de Navegación -->
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#inicio">Inicio</a></li>
+                        <li><a href="equipamiento.html">Equipamiento</a></li>
+                        <li><a href="capacitacion.html">Capacitación</a></li>
+                        <li><a href="herramientas.html">Herramientas</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Ubicación y Contacto -->
+                <div class="footer-col">
+                    <h4>Contacto & Ubicación</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-building-columns"></i> Av. Central Mza. D Lote 4, San Antonio - Mariscal Nieto, Moquegua</li>
+                        <li><i class="fa-solid fa-id-card"></i> RUC: 20608197037</li>
+                        <li><i class="fa-solid fa-phone"></i> Teléfono: (053) 470132</li>
+                        <li><i class="fa-solid fa-clock"></i> Horario: Lun-Vie 8:00 AM - 5:00 PM</li>
+                        <li><i class="fa-solid fa-globe"></i> Web: <a href="https://www.munisanantonio-mariscalnieto.gob.pe/" target="_blank" rel="noopener" style="color: var(--teal-400);">munisanantonio-mariscalnieto.gob.pe</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Mapa de la Oficina Ambiental -->
+                <div class="footer-col">
+                    <h4>Oficina Ambiental</h4>
+                    <div class="location-map-card">
+                        <a href="https://maps.app.goo.gl/kdoFNSdmzsTRwCjH7" target="_blank" rel="noopener noreferrer" class="map-mockup" style="display: block; color: inherit; text-decoration: none;">
+                            <i class="fa-solid fa-map-location-dot icon-green" style="font-size: 2rem; margin-bottom: 8px;"></i>
+                            <strong style="display: block; font-size: 0.9rem;">GERENCIA DE SERVICIOS MUNICIPALES Y GESTIÓN AMBIENTAL - MDSA</strong>
+                            <p style="font-size: 0.78rem; color: #CBD5E1; margin-top: 4px;">San Antonio - MDSA</p>
+                            <span class="badge badge-success" style="margin-top: 10px;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver en Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <div class="container footer-bottom-content">
+                    <p>&copy; 2026 Municipalidad Distrital de San Antonio - Provincia Mariscal Nieto, Moquegua. Todos los derechos reservados.</p>
+                    <div class="footer-legal">
+                        <a href="https://www.transparencia.gob.pe/enlaces/pte_transparencia_enlaces.aspx?id_entidad=47947" target="_blank" rel="noopener">Portal de Transparencia</a>
+                        <span class="sep">•</span>
+                        <a href="https://www.gob.pe/munisanantonio-mariscalnieto" target="_blank" rel="noopener">GOB.PE MDSA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de Quejas y Denuncias Ambientales (FAB) -->
+    <a href="index.html#denuncia-form" class="floating-complaint-fab" id="fab-denuncia" title="Registrar Queja o Denuncia Ambiental">
+        <i class="fa-solid fa-bullhorn"></i>
+        <span class="fab-label">Denuncia Ambiental</span>
+        <span class="fab-pulse-dot"></span>
+    </a>
+
+    <!-- Botón Flotante para Desplazarse Rápidamente Hacia Arriba -->
+    <button class="back-to-top" id="back-to-top" aria-label="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Contenedor de Notificaciones Toast -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Script de la Aplicación -->
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,412 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Atención Ciudadana | Proyecto de Gestión Ambiental San Antonio</title>
+    <meta name="description" content="Página oficial de contacto de la Gerencia de Servicios Municipales y Gestión Ambiental MDSA San Antonio. Envíe sus sugerencias, denuncias ambientales o consultas técnicas.">
+    <meta name="keywords" content="Contacto, San Antonio, Gestión Ambiental, MDSA, Buzón Ciudadano, Atención al Vecino, Emergencia Ambiental">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Material 3 Eco Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- 1. ENCABEZADO Y NAVEGACIÓN -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="brand-name">Proyecto de Gestión Ambiental</span>
+                    <span class="brand-sub">Municipalidad Distrital de San Antonio - Mariscal Nieto</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="equipamiento.html" class="nav-link">Equipamiento</a></li>
+                    <li><a href="capacitacion.html" class="nav-link">Capacitación</a></li>
+                    <li><a href="herramientas.html" class="nav-link">Herramientas</a></li>
+                    <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="denuncia.html" class="btn btn-primary report-complaint-btn" title="Denuncia Ambiental">
+                    <i class="fa-solid fa-bullhorn"></i> <span class="btn-text">Denuncia Ambiental</span>
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menú de navegación">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. CABECERA HERO DE CONTACTO -->
+    <section class="section bg-forest text-white" style="padding: 70px 0 80px 0; background: linear-gradient(135deg, #0B3326 0%, #0F4C3A 60%, #0F766E 100%);">
+        <div class="container text-center">
+            <span class="hero-tag" style="background: rgba(16, 185, 129, 0.2); color: var(--teal-400); border: 1px solid rgba(20, 184, 166, 0.3);">
+                <i class="fa-solid fa-headset"></i> Atención Ciudadana & Transparencia
+            </span>
+            <h1 class="hero-title" style="font-size: 2.8rem; margin-top: 16px;">Contacto y Atención al Vecino</h1>
+            <p class="hero-description" style="max-width: 760px; margin: 0 auto; color: #CBD5E1;">
+                Comuníquese con la <strong>Gerencia de Servicios Municipales y Gestión Ambiental - MDSA</strong>. Estamos para atender sus consultas, solicitudes, proyectos vecinales y reportes ambientales.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- 4. FORMULARIO DE BUZÓN CIUDADANO EN PÁGINA DEDICADA -->
+    <section class="section" id="contacto-form" style="padding: 60px 0; background: linear-gradient(180deg, #F3F6F1 0%, #ffffff 100%);">
+        <div class="container">
+            <div class="cf-simple-card">
+                <!-- Cabecera -->
+                <div class="cf-header">
+                    <div class="cf-header-icon">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </div>
+                    <div>
+                        <h2 class="cf-title">Buzón Ciudadano</h2>
+                        <p class="cf-subtitle">Envíe su consulta o solicitud directamente a la Gerencia de Servicios Municipales y Gestión Ambiental MDSA.</p>
+                    </div>
+                </div>
+
+                <form id="contacto-page-form" novalidate>
+
+                    <!-- Bloque A: Datos Personales -->
+                    <fieldset class="cf-fieldset">
+                        <legend class="cf-legend">
+                            <span class="cf-legend-num">1</span>
+                            Sus datos de contacto
+                        </legend>
+                        <div class="cf-fields-grid">
+                            <div class="cf-field">
+                                <label class="cf-label" for="c-name">
+                                    <i class="fa-solid fa-user"></i> Nombre Completo
+                                </label>
+                                <input class="cf-input" type="text" id="c-name" name="c-name"
+                                    placeholder="Ej: Carlos Mendoza Rossi" required autocomplete="name">
+                            </div>
+                            <div class="cf-field">
+                                <label class="cf-label" for="c-dni">
+                                    <i class="fa-solid fa-id-card"></i> DNI
+                                    <span class="cf-hint" id="dni-hint">8 dígitos</span>
+                                </label>
+                                <input class="cf-input" type="text" id="c-dni" name="c-dni"
+                                    placeholder="12345678" maxlength="8" inputmode="numeric" required>
+                            </div>
+                            <div class="cf-field">
+                                <label class="cf-label" for="c-email">
+                                    <i class="fa-solid fa-envelope"></i> Correo Electrónico
+                                </label>
+                                <input class="cf-input" type="email" id="c-email" name="c-email"
+                                    placeholder="correo@ejemplo.com" required autocomplete="email">
+                            </div>
+                            <div class="cf-field">
+                                <label class="cf-label" for="c-phone">
+                                    <i class="fa-solid fa-phone"></i> Teléfono / WhatsApp
+                                </label>
+                                <input class="cf-input" type="tel" id="c-phone" name="c-phone"
+                                    placeholder="987 654 321" required autocomplete="tel">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Bloque B: Mensaje -->
+                    <fieldset class="cf-fieldset">
+                        <legend class="cf-legend">
+                            <span class="cf-legend-num">2</span>
+                            Su mensaje
+                        </legend>
+                        <div class="cf-field" style="margin-bottom: 16px;">
+                            <label class="cf-label" for="c-subject">
+                                <i class="fa-solid fa-tag"></i> Asunto
+                            </label>
+                            <input class="cf-input" type="text" id="c-subject" name="c-subject"
+                                placeholder="Breve descripción de su solicitud" required>
+                        </div>
+                        <div class="cf-field">
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                                <label class="cf-label" for="c-msg" style="margin-bottom:0;">
+                                    <i class="fa-solid fa-comment-dots"></i> Detalle del Mensaje
+                                </label>
+                                <span class="cf-charcount" id="c-msg-counter">0 / 600</span>
+                            </div>
+                            <textarea class="cf-input cf-textarea" id="c-msg" name="c-msg" rows="5"
+                                placeholder="Describa aquí su consulta o solicitud con el mayor detalle posible..." maxlength="600" required></textarea>
+                        </div>
+                    </fieldset>
+
+                    <!-- Aviso legal + Botón -->
+                    <div class="cf-footer">
+                        <p class="cf-privacy">
+                            <i class="fa-solid fa-lock"></i>
+                            Sus datos son tratados con total confidencialidad bajo la Ley N° 29733.
+                        </p>
+                        <button type="submit" class="cf-btn-submit" id="cf-submit-btn">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Enviar mi Solicitud
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 6. PREGUNTAS FRECUENTES (FAQ VECINAL) -->
+    <section class="section bg-alt" style="padding: 70px 0;">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle"><i class="fa-solid fa-circle-question"></i> Respuestas Rápidas</span>
+                <h2 class="section-title">Preguntas Frecuentes de los Vecinos</h2>
+                <p class="section-lead">Aclare sus dudas principales sobre los servicios ambientales del distrito de San Antonio.</p>
+            </div>
+
+            <div class="faq-accordion" id="faq-accordion-contacto">
+
+                <!-- FAQ Item 1 -->
+                <div class="faq-item md3-card">
+                    <button class="faq-question" type="button">
+                        <div class="faq-title-wrap">
+                            <div class="comp-icon-badge bg-forest" style="width: 42px; height: 42px; font-size: 1.1rem; flex-shrink: 0;">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <span><strong style="color: var(--amber-600); margin-right: 4px;">1.</strong> ¿Dónde está ubicada la Gerencia de Servicios Municipales y Gestión Ambiental?</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            La Gerencia de Servicios Municipales y Gestión Ambiental de la MDSA se encuentra en <strong>Av. Central Mza. D Lote 4, San Antonio, Provincia Mariscal Nieto, Moquegua</strong>. Puede encontrarnos en el mapa de Google ingresando "Municipalidad Distrital de San Antonio - Moquegua". RUC institucional: <strong>20608197037</strong>. Central telefónica: <strong>(053) 470132</strong>.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item md3-card">
+                    <button class="faq-question" type="button">
+                        <div class="faq-title-wrap">
+                            <div class="comp-icon-badge bg-teal" style="width: 42px; height: 42px; font-size: 1.1rem; flex-shrink: 0;">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <span><strong style="color: var(--amber-600); margin-right: 4px;">2.</strong> ¿Cuál es el horario de atención al ciudadano?</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            La oficina atiende presencialmente de <strong>lunes a viernes de 8:00 AM a 5:00 PM</strong>, sin interrupción al mediodía. Los sábados se atiende solo con cita previa. Para urgencias ambientales (vertimientos, quemas, tala indebida), el Serenazgo y la Eco-Patrulla están disponibles las <strong>24 horas, los 7 días de la semana</strong> al (053) 470132.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item md3-card">
+                    <button class="faq-question" type="button">
+                        <div class="faq-title-wrap">
+                            <div class="comp-icon-badge bg-amber" style="width: 42px; height: 42px; font-size: 1.1rem; flex-shrink: 0;">
+                                <i class="fa-solid fa-bullhorn"></i>
+                            </div>
+                            <span><strong style="color: var(--amber-600); margin-right: 4px;">3.</strong> ¿En qué casos puedo presentar una queja ambiental?</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Puede presentar una queja cuando identifique alguna de estas situaciones: <strong>quema de residuos o basura</strong> en vía pública o terrenos, <strong>vertimiento ilegal</strong> de aguas servidas o residuos sólidos, <strong>tala indebida</strong> de árboles o destrucción de áreas verdes, <strong>ruidos molestos</strong> de origen industrial o comercial, y <strong>abandono de residuos peligrosos</strong> en espacios públicos. Use el formulario de esta página o acceda directamente a la sección de <a href="denuncia.html" style="color: var(--teal-600); font-weight: 600;">Denuncia Ambiental</a>.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item md3-card">
+                    <button class="faq-question" type="button">
+                        <div class="faq-title-wrap">
+                            <div class="comp-icon-badge bg-cyan" style="width: 42px; height: 42px; font-size: 1.1rem; flex-shrink: 0;">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <span><strong style="color: var(--amber-600); margin-right: 4px;">4.</strong> ¿Qué tipo de sugerencias puedo enviar a la Gerencia Ambiental?</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Las sugerencias son bienvenidas en los siguientes casos: <strong>propuestas de nuevas áreas verdes o parques</strong> en su barrio, <strong>ideas para campañas de reciclaje o compostaje</strong> vecinales, <strong>mejoras en el servicio de recolección</strong> de residuos o poda, <strong>iniciativas de voluntariado ambiental</strong> o ecoferia, y <strong>comentarios sobre la calidad del servicio</strong> recibido. Envíe su sugerencia a través del Buzón Ciudadano de esta página y será atendida en un plazo máximo de <strong>5 días hábiles</strong>.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. PIE DE PÁGINA -->
+    <footer class="footer-section">
+        <div class="main-footer">
+            <div class="container footer-container">
+                
+                <!-- Col 1: Datos de la Marca -->
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="logo footer-logo">
+                        <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+                        <div class="logo-text">
+                            <span class="brand-name text-white">Proyecto de Gestión Ambiental</span>
+                            <span class="brand-sub light">Distrito San Antonio</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">
+                        Modernizando el monitoreo ambiental, la educación y los planes de acción para nuestra comunidad.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://web.facebook.com/p/Municipalidad-Distrital-de-San-Antonio-100089064622837/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/sanantonio.moquegua" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@muni.san.antonio" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.gob.pe/munisanantonio-mariscalnieto" target="_blank" rel="noopener noreferrer" aria-label="Gob.pe"><i class="fa-solid fa-globe"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Enlaces de Navegación -->
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#inicio">Inicio</a></li>
+                        <li><a href="equipamiento.html">Equipamiento</a></li>
+                        <li><a href="capacitacion.html">Capacitación</a></li>
+                        <li><a href="herramientas.html">Herramientas</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Ubicación y Contacto -->
+                <div class="footer-col">
+                    <h4>Contacto & Ubicación</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-building-columns"></i> Av. Central Mza. D Lote 4, San Antonio - Mariscal Nieto, Moquegua</li>
+                        <li><i class="fa-solid fa-id-card"></i> RUC: 20608197037</li>
+                        <li><i class="fa-solid fa-phone"></i> Teléfono: (053) 470132</li>
+                        <li><i class="fa-solid fa-clock"></i> Horario: Lun-Vie 8:00 AM - 5:00 PM</li>
+                        <li><i class="fa-solid fa-globe"></i> Web: <a href="https://www.munisanantonio-mariscalnieto.gob.pe/" target="_blank" rel="noopener" style="color: var(--teal-400);">munisanantonio-mariscalnieto.gob.pe</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Mapa de la Oficina Ambiental -->
+                <div class="footer-col">
+                    <h4>Oficina Ambiental</h4>
+                    <div class="location-map-card">
+                        <a href="https://maps.app.goo.gl/kdoFNSdmzsTRwCjH7" target="_blank" rel="noopener noreferrer" class="map-mockup" style="display: block; color: inherit; text-decoration: none;">
+                            <i class="fa-solid fa-map-location-dot icon-green" style="font-size: 2rem; margin-bottom: 8px;"></i>
+                            <strong style="display: block; font-size: 0.9rem;">GERENCIA DE SERVICIOS MUNICIPALES Y GESTIÓN AMBIENTAL - MDSA</strong>
+                            <p style="font-size: 0.78rem; color: #CBD5E1; margin-top: 4px;">San Antonio - MDSA</p>
+                            <span class="badge badge-success" style="margin-top: 10px;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver en Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <div class="container footer-bottom-content">
+                    <p>&copy; 2026 Municipalidad Distrital de San Antonio - Provincia Mariscal Nieto, Moquegua. Todos los derechos reservados.</p>
+                    <div class="footer-legal">
+                        <a href="https://www.transparencia.gob.pe/enlaces/pte_transparencia_enlaces.aspx?id_entidad=47947" target="_blank" rel="noopener">Portal de Transparencia</a>
+                        <span class="sep">•</span>
+                        <a href="https://www.gob.pe/munisanantonio-mariscalnieto" target="_blank" rel="noopener">GOB.PE MDSA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de Quejas y Denuncias Ambientales (FAB) -->
+    <a href="denuncia.html" class="floating-complaint-fab" id="fab-denuncia" title="Registrar Queja o Denuncia Ambiental">
+        <i class="fa-solid fa-bullhorn"></i>
+        <span class="fab-label">Denuncia Ambiental</span>
+        <span class="fab-pulse-dot"></span>
+    </a>
+
+    <!-- Botón Flotante para Desplazarse Rápidamente Hacia Arriba -->
+    <button class="back-to-top" id="back-to-top" aria-label="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Contenedor de Notificaciones Toast -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Script de la Aplicación -->
+    <script src="js/app.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+        /* --- Contador de caracteres en textarea --- */
+        const msgArea = document.getElementById('c-msg');
+        const msgCounter = document.getElementById('c-msg-counter');
+        if (msgArea && msgCounter) {
+            msgArea.addEventListener('input', () => {
+                msgCounter.textContent = msgArea.value.length + ' / 600';
+            });
+        }
+
+        /* --- Contador DNI en tiempo real --- */
+        const dniInput = document.getElementById('c-dni');
+        const dniHint  = document.getElementById('dni-hint');
+        if (dniInput && dniHint) {
+            dniInput.addEventListener('input', () => {
+                const len = dniInput.value.replace(/\D/g,'').length;
+                dniHint.textContent = len + '/8 dígitos';
+                dniHint.style.color = len === 8 ? '#059669' : '';
+                dniInput.value = dniInput.value.replace(/\D/g,'');
+            });
+        }
+
+        /* --- Resaltar tipo de consulta seleccionado --- */
+        document.querySelectorAll('.cf-type-option input[type=radio]').forEach(radio => {
+            radio.addEventListener('change', () => {
+                document.querySelectorAll('.cf-type-box').forEach(b => b.classList.remove('selected'));
+                if (radio.checked) radio.closest('.cf-type-option').querySelector('.cf-type-box').classList.add('selected');
+            });
+            // Init estado inicial
+            if (radio.checked) radio.closest('.cf-type-option').querySelector('.cf-type-box').classList.add('selected');
+        });
+
+        /* --- Envío del formulario --- */
+        const contactoPageForm = document.getElementById('contacto-page-form');
+        const submitBtn = document.getElementById('cf-submit-btn');
+        if (contactoPageForm) {
+            contactoPageForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                if (!contactoPageForm.checkValidity()) {
+                    contactoPageForm.reportValidity();
+                    return;
+                }
+                const name = (document.getElementById('c-name').value || 'Ciudadano').trim();
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Enviando...';
+                }
+                setTimeout(() => {
+                    showToast('¡Gracias ' + name + '! Su mensaje fue enviado con éxito a la Gerencia Ambiental MDSA.');
+                    contactoPageForm.reset();
+                    if (msgCounter) msgCounter.textContent = '0 / 600';
+                    if (dniHint)   dniHint.textContent = '8 dígitos';
+                    if (submitBtn) { submitBtn.disabled = false; submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Enviar mi Solicitud'; }
+                }, 800);
+            });
+        }
+    });
+    </script>
+</body>
+</html>
