@@ -818,47 +818,89 @@ function initComplaintFormWizard() {
 }
 
 /* --------------------------------------------------------------------------
-   13. MANEJADOR DE CARGA Y VISTA PREVIA DE FOTOGRAFÍAS (HASTA 4 FOTOS)
+   13. MANEJADOR DE CARGA Y VISTA PREVIA DE FOTOGRAFÍAS (HASTA 5 FOTOS)
    -------------------------------------------------------------------------- */
 function initPhotoUploadHandler() {
     const uploadZone = document.getElementById('photo-upload-zone');
     const fileInput = document.getElementById('denuncia-photos');
+    const cameraInput = document.getElementById('denuncia-photos-camera');
+    const galleryInput = document.getElementById('denuncia-photos-gallery');
+    const btnTakePhoto = document.getElementById('btn-take-photo');
+    const btnChooseGallery = document.getElementById('btn-choose-gallery');
     const previewContainer = document.getElementById('photo-preview-container');
 
-    if (!uploadZone || !fileInput || !previewContainer) return;
+    if (!previewContainer) return;
 
-    uploadZone.addEventListener('click', () => fileInput.click());
+    let accumulatedPhotos = [];
 
-    uploadZone.addEventListener('dragover', (e) => {
-        e.preventDefault();
-        uploadZone.style.background = '#DCFCE7';
-    });
+    // Disparar cámara en celular
+    if (btnTakePhoto && cameraInput) {
+        btnTakePhoto.addEventListener('click', () => cameraInput.click());
+        cameraInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) {
+                handleFiles(e.target.files);
+                cameraInput.value = '';
+            }
+        });
+    }
 
-    uploadZone.addEventListener('dragleave', () => {
-        uploadZone.style.background = '#F0FDF4';
-    });
+    // Disparar selección de galería/dispositivo
+    if (btnChooseGallery && galleryInput) {
+        btnChooseGallery.addEventListener('click', () => galleryInput.click());
+        galleryInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) {
+                handleFiles(e.target.files);
+                galleryInput.value = '';
+            }
+        });
+    }
 
-    uploadZone.addEventListener('drop', (e) => {
-        e.preventDefault();
-        uploadZone.style.background = '#F0FDF4';
-        if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
-            handleFiles(e.dataTransfer.files);
-        }
-    });
+    if (uploadZone && fileInput) {
+        uploadZone.addEventListener('click', () => fileInput.click());
 
-    fileInput.addEventListener('change', (e) => {
-        if (e.target.files && e.target.files.length > 0) {
-            handleFiles(e.target.files);
-        }
-    });
+        uploadZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadZone.style.background = '#FEF3C7';
+        });
+
+        uploadZone.addEventListener('dragleave', () => {
+            uploadZone.style.background = '#FFFBFB';
+        });
+
+        uploadZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadZone.style.background = '#FFFBFB';
+            if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
+                handleFiles(e.dataTransfer.files);
+            }
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files && e.target.files.length > 0) {
+                handleFiles(e.target.files);
+                fileInput.value = '';
+            }
+        });
+    }
 
     function handleFiles(files) {
-        const fileArr = Array.from(files).slice(0, 4);
+        const fileArr = Array.from(files).filter(f => f.type.startsWith('image/'));
+        let added = false;
+        fileArr.forEach(file => {
+            if (accumulatedPhotos.length < 5) {
+                accumulatedPhotos.push(file);
+                added = true;
+            } else if (!added) {
+                showToast('Sólo se permite adjuntar un máximo de 5 fotografías.');
+                added = true;
+            }
+        });
+        renderPreviews();
+    }
+
+    function renderPreviews() {
         previewContainer.innerHTML = '';
-
-        fileArr.forEach((file, index) => {
-            if (!file.type.startsWith('image/')) return;
-
+        accumulatedPhotos.forEach((file, index) => {
             const reader = new FileReader();
             reader.onload = (e) => {
                 const thumbBox = document.createElement('div');
@@ -870,7 +912,8 @@ function initPhotoUploadHandler() {
 
                 thumbBox.querySelector('.photo-thumb-remove').addEventListener('click', (ev) => {
                     ev.stopPropagation();
-                    thumbBox.remove();
+                    accumulatedPhotos.splice(index, 1);
+                    renderPreviews();
                 });
 
                 previewContainer.appendChild(thumbBox);

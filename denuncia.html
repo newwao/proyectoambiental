@@ -208,17 +208,43 @@
 
                             <div class="cf-field">
                                 <label class="cf-label">
-                                    <i class="fa-solid fa-camera" style="color: #D97706;"></i> Tomar foto o adjuntar imágenes (Opcional):
+                                    <i class="fa-solid fa-camera" style="color: #D97706;"></i> Adjuntar Fotografías / Evidencias (Opcional - Hasta 5 fotos):
                                 </label>
-                                <div class="photo-upload-zone" id="photo-upload-zone" style="border: 2px dashed #D97706; background: #FFFBFB; border-radius: 12px; padding: 20px; text-align: center; cursor: pointer; transition: var(--transition);">
-                                    <i class="fa-solid fa-cloud-arrow-up" style="font-size: 2.2rem; color: #D97706; margin-bottom: 6px; display: block;"></i>
-                                    <strong style="font-size: 0.95rem; color: #78350F; display: block; margin-bottom: 2px;">
-                                        Tocar aquí para tomar foto con su celular
-                                    </strong>
-                                    <span style="font-size: 0.78rem; color: var(--text-muted);">Soporta JPG, PNG, WEBP (Máximo 4 imágenes)</span>
-                                    <input type="file" id="denuncia-photos" accept="image/*" multiple capture="environment" style="display: none;">
+
+                                <!-- Opciones de Selección: Cámara o Galería -->
+                                <div class="df-photo-actions" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 12px;">
+                                    <button type="button" class="df-photo-choice-btn btn-camera" id="btn-take-photo">
+                                        <i class="fa-solid fa-camera"></i>
+                                        <div class="df-photo-choice-text">
+                                            <strong>Tomar Foto</strong>
+                                            <span>Abrir Cámara</span>
+                                        </div>
+                                    </button>
+
+                                    <button type="button" class="df-photo-choice-btn btn-gallery" id="btn-choose-gallery">
+                                        <i class="fa-solid fa-images"></i>
+                                        <div class="df-photo-choice-text">
+                                            <strong>Galería / Archivos</strong>
+                                            <span>Elegir del Dispositivo</span>
+                                        </div>
+                                    </button>
                                 </div>
-                                <div id="photo-preview-container" style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px;"></div>
+
+                                <!-- Inputs Ocultos -->
+                                <input type="file" id="denuncia-photos-camera" accept="image/*" capture="environment" style="display: none;">
+                                <input type="file" id="denuncia-photos-gallery" accept="image/*" multiple style="display: none;">
+                                <input type="file" id="denuncia-photos" accept="image/*" multiple style="display: none;">
+
+                                <!-- Zona Drag & Drop de Respaldo -->
+                                <div class="photo-upload-zone" id="photo-upload-zone" style="border: 2px dashed #D97706; background: #FFFBFB; border-radius: 12px; padding: 14px; text-align: center; cursor: pointer; transition: var(--transition);">
+                                    <i class="fa-solid fa-cloud-arrow-up" style="font-size: 1.6rem; color: #D97706; margin-bottom: 4px; display: block;"></i>
+                                    <span style="font-size: 0.85rem; font-weight: 600; color: #78350F; display: block;">
+                                        O arrastre sus fotografías aquí
+                                    </span>
+                                    <span style="font-size: 0.78rem; color: var(--text-muted);">Soporta JPG, PNG, WEBP (Hasta 5 imágenes)</span>
+                                </div>
+
+                                <div id="photo-preview-container" style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px;"></div>
                             </div>
                         </div>
                     </div>
